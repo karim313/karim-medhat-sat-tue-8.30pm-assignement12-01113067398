@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CSS/all.min.css">
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <!-- ملفات التنسيقات -->
+  <link rel="stylesheet" href="CSS/contact.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <title>Weather</title>
+</head>
+
+<body class="overflow-x-hidden">
+  <nav class="navbar navbar-dark navbar-expand-lg ">
+    <div class="container-fluid w-75 py-4">
+      <a class="navbar-brand d-flex" href="#">
+        <img src="images/logo@2x.png" alt="" class="me-1">
+        <span class="logo-title d-flex align-items-center flex-column">
+          <span class="logo-name">Weather</span>
+          <span class="logo-description">tagline goes here</span>
+        </span>
+      </a>
+      <button class="navbar-toggler " type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon "></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 p-3 align-items-center">
+          <li class="nav-item me-4">
+            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item me-4">
+            <a class="nav-link" href="#">News</a>
+          </li>
+          <li class="nav-item me-4">
+            <a class="nav-link" href="#">Live cameras</a>
+          </li>
+          <li class="nav-item me-4">
+            <a class="nav-link" href="#">Photos</a>
+          </li>
+          <li class="nav-item me-3">
+            <a class="nav-link active" href="#">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="contact"class=row>
+
+    <div class="container col-md-8 m-auto">
+      <div class="backToHome">
+        <a href="index.html" style="color: rgb(191, 193, 200);">Home &nbsp; </a>
+        <i class="fa-solid fa-arrow-right" style="color: rgb(191, 193, 200);"></i>
+        &nbsp; <span> Contact</span>
+      </div>
+
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <div class="card position-relative"
+            style="width: 27rem; height: 20rem;background-color: #262936;color:rgb(191, 193, 200) ;">
+            <div class="card-body position-absolute bottom-0 w-100">
+              <div class="row">
+                <div class="col-9 d-flex align-items-center">
+                  <img src="images/icon-marker@2x.png" style="width: 20px; margin-right: 4px;" alt="">
+                  <span>Company Name INC. 2803 Avenue Street, Los Angeles</span>
+                </div>
+                <div class="col-12 mt-3">
+                  <div class="row">
+                    <div class="col-5 d-flex align-items-center mb-2">
+                      <img src="images/icon-phone@2x.png" style="width: 20px; margin-right: 4px;" alt="">
+                      <span>+1 800 314 235</span>
+                    </div>
+                    <div class="col-6 d-flex align-items-center">
+                      <img src="images/icon-envelope@2x.png" style="width: 20px; margin-right: 4px;" alt="">
+                      <span>contact@companyname.com</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="container">
+            <h2 class="text-white">Contact us</h2>
+            <p style="color:rgb(191, 193, 200) ;">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi consectetur inventore ducimus,
+              facilis, numquam id soluta omnis eius recusandae nesciunt vero repellat harum cum. Nisi facilis
+              odit hic, ipsum sed!
+            </p>
+            <div class="form row g-3">
+              <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Your Name">
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="Your Email">
+              </div>
+              <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Subject">
+              </div>
+              <div class="col-md-6">
+                <input type="tel" class="form-control" placeholder="Phone">
+              </div>
+              <div class="col-12">
+                <textarea class="form-control" rows="3" placeholder="Your Message"></textarea>
+                <button class="btn btn-primary mt-2">Submit</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- end container -->
+  </section>
+
+  <footer class="mt-5 w-100">
+    <div class="container ">
+      <div class="row">
+        <div class="col-md-8">
+          <div class="search mt-5 row ">
+            <form class="d-flex rounded m-auto col-md-11" role="search" onsubmit="clearInput(event)">
+              <div class="input-group">
+                <input class="form-control shadow-none text-white border-0 " type="email"
+                  placeholder="Enter your email to subscribe..." aria-label="email" name="email" />
+                <div class="btn-div p-1 me-2 d-flex align-items-center">
+                  <button id="search-btn" type="submit">Subscribe</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-md-4 d-flex align-items-center">
+          <div class="social-media mt-5 p-3 d-flex">
+            <a href="#" class="me-2 rounded-circle d-flex justify-content-center align-items-center text-decoration-none"
+              style="width:45px; height:45px;">
+              <i class="fa-brands fa-facebook-f fs-5"></i>
+            </a>
+            <a href="#" class="me-2 rounded-circle d-flex justify-content-center align-items-center text-decoration-none"
+              style="width:45px; height:45px;">
+              <i class="fa-brands fa-twitter fs-5"></i>
+            </a>
+            <a href="#" class="me-2 rounded-circle d-flex justify-content-center align-items-center text-decoration-none"
+              style="width:45px; height:45px;">
+              <i class="fa-brands fa-google fs-5"></i>
+            </a>
+            <a href="#" class="me-2 rounded-circle d-flex justify-content-center align-items-center text-decoration-none"
+              style="width:45px; height:45px;">
+              <i class="fa-brands fa-pinterest fs-5"></i>
+            </a>
+          </div>
+        </div>
+        <p class="m-md-2 mt-3 mb-5 text-center"
+          style="font-size: .875rem;font-weight: 400;color:rgb(191, 193, 200);">
+          Copyright 2014 Company name. Designed by Themezy. All rights reserved
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
